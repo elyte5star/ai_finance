@@ -1,1 +1,1 @@
-# ai_finance
+# Predicting stocks
